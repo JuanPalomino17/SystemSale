@@ -1,0 +1,36 @@
+# ========================
+# Monorepo root .gitignore
+# ========================
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Environment (nunca subir credenciales)
+.env
+.env.*
+!.env.example
+
+# Editores
+.idea/
+*.sublime-workspace
+
+# Temporales
+.temp
+.tmp
+pids
+*.pid
+*.pid.lock
+
+# Reportes de diagnóstico Node
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Cada subcarpeta tiene su propio .gitignore para
+# node_modules, dist, .angular/cache, etc.
